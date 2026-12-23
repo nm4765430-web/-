@@ -1,0 +1,13 @@
+{
+  "name": "railway-captcha-solver",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node solver_server.js"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
